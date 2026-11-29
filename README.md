@@ -6,7 +6,7 @@
 -->
 
 <p align="center">
-<a href="https://www.sangamgupta.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/header-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/header-light.svg" width="100%" alt="Sangam Gupta, ML engineer and data scientist in Mumbai. I build models in Python and scikit-learn, LLM apps and RAG with LangChain, and I ship AI products with AI coding assistants."></picture></a>
+<a href="https://www.sangamgupta.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/header-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/header-light.svg" width="100%" alt="Sangam Gupta, ML engineer and data scientist in Mumbai. I build models in Python and scikit-learn, LLM apps, RAG and multi-agent systems with LangChain, and I ship AI products with AI coding assistants."></picture></a>
 </p>
 
 <p align="center">
@@ -21,19 +21,19 @@
 
 ## Selected work
 
-The first five are my own machine-learning work; where AI helped with an app around the model, the card says so. The last three I shipped with AI coding assistants: the idea and the launch are mine, the code is theirs.
+The first five are my own work in generative AI and machine learning; where AI helped with the app around it, the card says so. The last three I shipped with AI coding assistants: the idea and the launch are mine, the code is theirs.
 
 <!-- PROJECTS:START -->
 <p>
+<a href="https://www.sangamgupta.in/work/multi-agent-research"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-multi-agent-research-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-multi-agent-research-light.svg" width="49%" alt="Multi-Agent AI Research System: A team of AI agents that researches any topic on the web, writes a structured report and reviews its own work. (Mine · Streamlit UI built with AI help)"></picture></a>
 <a href="https://www.sangamgupta.in/work/credit-risk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-credit-risk-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-credit-risk-light.svg" width="49%" alt="Credit Risk Predictor: Estimates how likely a loan applicant is to default, tuned to catch more risky applicants rather than to look accurate. (My own work)"></picture></a>
+</p>
+<p>
 <a href="https://www.sangamgupta.in/work/house-price-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-house-price-prediction-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-house-price-prediction-light.svg" width="49%" alt="House Price Prediction: Estimates a California district&#x27;s median house value; the best of nine models I compared explains 83% of the variance. (My own work)"></picture></a>
-</p>
-<p>
 <a href="https://www.sangamgupta.in/work/customer-intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-customer-intelligence-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-customer-intelligence-light.svg" width="49%" alt="Customer Intelligence: Turns raw transactions into customer segments a business can act on, served to a web app and an Android app from one API. (Mine · Android app built with AI help)"></picture></a>
-<a href="https://www.sangamgupta.in/work/newsintel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-newsintel-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-newsintel-light.svg" width="49%" alt="NewsIntel: Paste a headline or article and get a real-or-fake verdict in seconds. (Mine · Flask app built with AI help)"></picture></a>
 </p>
 <p>
-<a href="https://www.sangamgupta.in/work/student-marks"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-student-marks-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-student-marks-light.svg" width="49%" alt="Student Marks Predictor: Predicts a student&#x27;s final exam marks from 18 academic, study and lifestyle factors. (Mine · Android app built with AI help)"></picture></a>
+<a href="https://www.sangamgupta.in/work/newsintel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-newsintel-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-newsintel-light.svg" width="49%" alt="NewsIntel: Paste a headline or article and get a real-or-fake verdict in seconds. (Mine · Flask app built with AI help)"></picture></a>
 <a href="https://www.sangamgupta.in/work/profilepilot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-profilepilot-dark.svg"><img src="https://raw.githubusercontent.com/TheSangamX/TheSangamX/main/profile/svg/project-profilepilot-light.svg" width="49%" alt="ProfilePilot: An Android app with 500+ downloads that coaches people to a stronger professional profile, without inventing a single achievement. (Built with AI coding assistants · my idea and launch)"></picture></a>
 </p>
 <p>

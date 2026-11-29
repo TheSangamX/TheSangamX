@@ -1,24 +1,24 @@
 {
   "site": "https://www.sangamgupta.in",
   "repo": "TheSangamX/TheSangamX",
-  "intro": "I build models in Python and scikit-learn, LLM apps and RAG with LangChain, and I ship AI products with AI coding assistants.",
+  "intro": "I build models in Python and scikit-learn, LLM apps, RAG and multi-agent systems with LangChain, and I ship AI products with AI coding assistants.",
   "featured": [
+    "multi-agent-research",
     "credit-risk",
     "house-price-prediction",
     "customer-intelligence",
     "newsintel",
-    "student-marks",
     "profilepilot",
     "dealshield-ai",
     "sangamgupta-in"
   ],
   "ask": {
     "question": "What has Sangam built on his own?",
-    "answer": "On his own: a credit risk model tuned to catch defaulters (0.76 ROC-AUC, 41.8% of defaulters caught at a 15% threshold), customer segments with K-Means served by FastAPI on AWS EC2, and a house price model that explains 83% of the variance. ProfilePilot and DealShield AI were built by AI coding assistants from his ideas, and he launched them.",
+    "answer": "On his own: a multi-agent research system where a critic sends any report scoring below 7 back for a rewrite (its Streamlit screen was built with AI help), a credit risk model tuned to catch defaulters (0.76 ROC-AUC, 41.8% of defaulters caught at a 15% threshold), and customer segments with K-Means served by FastAPI on AWS EC2. ProfilePilot and DealShield AI were built by AI coding assistants from his ideas, and he launched them.",
     "sources": [
+      "multi-agent-research",
       "credit-risk",
-      "customer-intelligence",
-      "house-price-prediction"
+      "customer-intelligence"
     ]
   },
   "links": [

@@ -122,6 +122,7 @@ class Svg:
             opts = subset.Options()
             opts.flavor = "woff2"
             opts.layout_features = ["kern", "liga"]
+            opts.recalc_timestamp = False  # same text, same bytes: no daily commits without a real change
             font = subset.load_font(os.path.join(PROFILE, "fonts", file), opts)
             s = subset.Subsetter(opts)
             s.populate(text="".join(sorted(chars | {" "})))
@@ -329,7 +330,8 @@ def project_card(theme, p):
         s.text(58, 51, tag, "sansm", 15, t["ink"])
     else:
         s.text(46, 51, tag, "sansm", 15, t["graphite"])
-    s.text(32, 116, p["name"], "serif", 42, t["ink"], attrs='letter-spacing="-0.5"')
+    name_size = round(min(42, 42 * 536 / width(p["name"], "serif", 42)), 1)
+    s.text(32, 116, p["name"], "serif", name_size, t["ink"], attrs='letter-spacing="-0.5"')
     y = 154
     for line in wrap(p["impact"], "sans", 20, 536)[:3]:
         s.text(32, y, line, "sans", 20, t["graphite"])
@@ -375,7 +377,7 @@ def toolkit(theme, groups):
     def chips(items, maxw):
         rows, row, x = [], [], 0
         for it in items:
-            w = width(it, "sans", 16) + 26
+            w = min(width(it, "sans", 16) + 26, maxw)
             if row and x + w > maxw:
                 rows.append(row)
                 row, x = [], 0
@@ -405,7 +407,8 @@ def toolkit(theme, groups):
                 for it, x, w in row:
                     yy = y0 + 38 + i * 42
                     s.add(f'<rect x="{x0 + x:.1f}" y="{yy}" width="{w:.1f}" height="33" rx="16.5" fill="{t["inset"]}" stroke="{t["rule"]}"/>')
-                    s.text(x0 + x + 13, yy + 22, it, "sans", 16, t["ink"])
+                    size = 16 if width(it, "sans", 16) + 26 <= w else 16 * (w - 26) / width(it, "sans", 16)
+                    s.text(x0 + x + 13, yy + 22, it, "sans", round(size, 1), t["ink"])
         y0 += rh + 26
     if assisted:
         s.add(f'<line x1="{pad}" y1="{y0 + 6}" x2="{1200 - pad}" y2="{y0 + 6}" stroke="{t["rule"]}"/>')
@@ -478,6 +481,12 @@ def main():
         write("numbers", theme, numbers(theme, items))
         for p in featured:
             write(f"project-{p['slug']}", theme, project_card(theme, p))
+    # Cards for projects no longer featured would only go stale, so remove them.
+    keep = {f"project-{p['slug']}-{t}.svg" for p in featured for t in THEMES}
+    for f in os.listdir(OUT):
+        if f.startswith("project-") and f not in keep:
+            os.remove(os.path.join(OUT, f))
+    for theme in THEMES:
         write("toolkit", theme, toolkit(theme, resume["skills"]))
         write("footer", theme, footer(theme))
 
