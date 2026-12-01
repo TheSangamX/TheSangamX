@@ -55,14 +55,14 @@ The first five are my own work in generative AI and machine learning; where AI h
 ## Latest writing
 
 <!-- WRITING:START -->
+**[When to use an agent and when a chain: notes from my research pipeline](https://www.sangamgupta.in/writing/when-to-use-an-agent-and-when-a-chain)** <sub>2026-11-30</sub><br>
+My multi-agent research system has four steps. Only two of them are agents; the other two are plain LangChain chains. Here's the rule I used to split them, and the critic loop that sends any report scoring below 7 back for one rewrite.
+
 **[One K-Means model, two apps: serving it from FastAPI on EC2](https://www.sangamgupta.in/writing/one-kmeans-model-two-apps)** <sub>2026-11-23</sub><br>
 My customer segmentation model answers a Streamlit web app and an Android app from one small FastAPI service on AWS EC2. Here's what the service does, and what it doesn't do yet.
 
 **[Nine regression models, one split: what my comparison can and can't say](https://www.sangamgupta.in/writing/nine-regression-models-one-split)** <sub>2026-11-16</sub><br>
 I trained nine scikit-learn regressors on the California housing data. The winner was clear, but some of the gaps in my table say more about default settings than about the algorithms.
-
-**[Why I picked the clustering model with the lower score](https://www.sangamgupta.in/writing/why-i-picked-the-clustering-model-with-the-lower-score)** <sub>2026-11-13</sub><br>
-DBSCAN beat K-Means on silhouette score in my customer segmentation project. It also put 98% of customers in one group. Here's how I chose.
 <!-- WRITING:END -->
 
 [All posts on sangamgupta.in](https://www.sangamgupta.in/writing) · also on [DEV](https://dev.to/thesangamx) · [RSS](https://www.sangamgupta.in/feed.xml)
