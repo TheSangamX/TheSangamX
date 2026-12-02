@@ -4,10 +4,10 @@
   "intro": "I build models in Python and scikit-learn, LLM apps, RAG and multi-agent systems with LangChain, and I ship AI products with AI coding assistants.",
   "featured": [
     "multi-agent-research",
+    "meetmind",
     "credit-risk",
     "house-price-prediction",
     "customer-intelligence",
-    "newsintel",
     "profilepilot",
     "dealshield-ai",
     "sangamgupta-in"
