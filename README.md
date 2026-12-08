@@ -55,14 +55,14 @@ The first five are my own work in generative AI and machine learning; where AI h
 ## Latest writing
 
 <!-- WRITING:START -->
+**[The limits that shaped MeetMind, my meeting assistant](https://www.sangamgupta.in/writing/the-limits-that-shaped-meetmind)** <sub>2026-12-07</sub><br>
+MeetMind turns a meeting recording into a transcript, a summary, action items and a chat over what was said. Much of its design follows from three limits, a 25 MB upload cap, 8,000 tokens a minute and the memory of a free server, plus a rule against guessing.
+
 **[When to use an agent and when a chain: notes from my research pipeline](https://www.sangamgupta.in/writing/when-to-use-an-agent-and-when-a-chain)** <sub>2026-11-30</sub><br>
 My multi-agent research system has four steps. Only two of them are agents; the other two are plain LangChain chains. Here's the rule I used to split them, and the critic loop that sends any report scoring below 7 back for one rewrite.
 
 **[One K-Means model, two apps: serving it from FastAPI on EC2](https://www.sangamgupta.in/writing/one-kmeans-model-two-apps)** <sub>2026-11-23</sub><br>
 My customer segmentation model answers a Streamlit web app and an Android app from one small FastAPI service on AWS EC2. Here's what the service does, and what it doesn't do yet.
-
-**[Nine regression models, one split: what my comparison can and can't say](https://www.sangamgupta.in/writing/nine-regression-models-one-split)** <sub>2026-11-16</sub><br>
-I trained nine scikit-learn regressors on the California housing data. The winner was clear, but some of the gaps in my table say more about default settings than about the algorithms.
 <!-- WRITING:END -->
 
 [All posts on sangamgupta.in](https://www.sangamgupta.in/writing) · also on [DEV](https://dev.to/thesangamx) · [RSS](https://www.sangamgupta.in/feed.xml)
