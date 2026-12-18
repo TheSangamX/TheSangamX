@@ -21,7 +21,7 @@
 
 ## Selected work
 
-The first five are my own work in generative AI and machine learning; where AI helped, the card says how. The last three I shipped with AI coding assistants: the idea and the launch are mine, the code is theirs.
+The first six are my own work in generative AI and machine learning; where AI helped, the card says how. The last three I shipped with AI coding assistants: the idea and the launch are mine, the code is theirs.
 
 <!-- PROJECTS:START -->
 <p>
