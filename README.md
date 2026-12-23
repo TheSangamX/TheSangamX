@@ -58,14 +58,14 @@ The first six are my own work in generative AI and machine learning; where AI he
 ## Latest writing
 
 <!-- WRITING:START -->
+**[35 out of 35, and still missing documents: testing the search in my RAG assistant](https://www.sangamgupta.in/writing/35-out-of-35-and-still-missing-documents)** <sub>2026-12-21</sub><br>
+My research assistant found a right document for every one of its 35 test questions. A second number, 93%, shows what that perfect score hides. Here's what each one measures, and what neither of them can tell me.
+
 **[Reading my student marks model: which input matters most depends on the unit](https://www.sangamgupta.in/writing/reading-my-student-marks-model)** <sub>2026-12-14</sub><br>
 My student marks predictor is a linear regression, so every prediction is a sum I can read off the saved pipeline. Here's what its coefficients say, and two things that make them easy to misread.
 
 **[The limits that shaped MeetMind, my meeting assistant](https://www.sangamgupta.in/writing/the-limits-that-shaped-meetmind)** <sub>2026-12-07</sub><br>
 MeetMind turns a meeting recording into a transcript, a summary, action items and a chat over what was said. Much of its design follows from three limits, a 25 MB upload cap, 8,000 tokens a minute and the memory of a free server, plus a rule against guessing.
-
-**[When to use an agent and when a chain: notes from my research pipeline](https://www.sangamgupta.in/writing/when-to-use-an-agent-and-when-a-chain)** <sub>2026-11-30</sub><br>
-My multi-agent research system has four steps. Only two of them are agents; the other two are plain LangChain chains. Here's the rule I used to split them, and the critic loop that sends any report scoring below 7 back for one rewrite.
 <!-- WRITING:END -->
 
 [All posts on sangamgupta.in](https://www.sangamgupta.in/writing) · also on [DEV](https://dev.to/thesangamx) · [RSS](https://www.sangamgupta.in/feed.xml)
